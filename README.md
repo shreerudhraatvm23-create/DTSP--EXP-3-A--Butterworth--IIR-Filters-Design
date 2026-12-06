@@ -360,6 +360,7 @@ disp("H(z) = "), disp(Hz);
 
 ## OUTPUT (BPF) : 
 
+<img width="1908" height="1006" alt="image" src="https://github.com/user-attachments/assets/f254720a-c4ac-4eda-893b-f3c32bf9475e" />
 
 
 ## OUTPUT (BSF) : 

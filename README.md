@@ -355,12 +355,11 @@ disp("H(z) = "), disp(Hz);
 
 ## OUTPUT (HPF) :
 
-<img width="1908" height="998" alt="image" src="https://github.com/user-attachments/assets/ea34464b-1b03-401b-963a-520acb7005b6" />
+<img width="1908" height="1014" alt="image" src="https://github.com/user-attachments/assets/94e12f53-78e5-4466-af32-1c600a489efd" />
 
 
 ## OUTPUT (BPF) : 
 
-<img width="1908" height="1014" alt="image" src="https://github.com/user-attachments/assets/94e12f53-78e5-4466-af32-1c600a489efd" />
 
 
 ## OUTPUT (BSF) : 
